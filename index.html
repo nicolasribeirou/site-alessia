@@ -1,0 +1,217 @@
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alessia Zambruno - Escritora Infantil</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Dancing+Script:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="./assets/borboleta.jpg" alt="Logo Borboleta" />
+        <h1>Alessia Zambruno</h1>
+      </div>
+      <nav>
+        <div class="mobile-menu">
+          <i class="fas fa-bars"></i>
+        </div>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#livros">Livros</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-nav" id="mobileNav">
+        <div class="close-menu" id="closeMenu">
+          <i class="fas fa-times"></i>
+        </div>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#livros">Livros</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="overlay" id="overlay"></div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Transformando sonhos em asas de borboleta</h2>
+        <p>
+          Descubra o mundo encantado da escritora Alessia Zambruno e sua obra
+          que encanta crianças e adultos
+        </p>
+        <a href="#livros" class="btn">Conheça o livro</a>
+        <a href="#eventos" class="btn-outline">Próximos eventos</a>
+      </div>
+    </section>
+
+    <section id="livros" class="book-section">
+      <div class="book-cover">
+        <img
+          src="./assets/borboleta-10.jpg"
+          alt="Como se tornar uma borboleta em 10 passos"
+        />
+      </div>
+      <div class="book-info">
+        <h3>Como se tornar uma borboleta em 10 passos</h3>
+        <p>
+          Uma jornada mágica de transformação pessoal para crianças. Cada passo
+          é uma aventura colorida que ensina sobre crescimento, autodescoberta e
+          a beleza das mudanças.
+        </p>
+        <p>
+          O livro já encantou mais de 5.000 crianças e foi indicado por
+          pedagogos como uma ferramenta essencial para trabalhar desenvolvimento
+          emocional infantil.
+        </p>
+        <div class="cta-buttons">
+          <a
+            href="https://www.amazon.com.br/Como-tornar-uma-borboleta-passos-ebook/dp/B0DLLB2V58?ref_=ast_author_dp"
+            class="btn"
+            >Comprar agora</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="author-section">
+      <div class="author-photo">
+        <img src="./assets/alessia-foto.jpg" alt="Foto de Alessia Zambruno" />
+      </div>
+      <div class="author-info">
+        <h3>Conheça Alessia</h3>
+        <p>
+          Alessia Zambruno é uma apaixonada por histórias infantis que inspiram
+          transformação. Com formação em pedagogia e especialização em
+          literatura infantil, ela cria mundos mágicos onde borboletas ensinam
+          sobre crescimento e autodescoberta.
+        </p>
+        <p>
+          Seu trabalho já foi reconhecido por importantes prêmios de literatura
+          infantil e suas histórias são utilizadas em escolas por todo o país
+          como material de apoio pedagógico.
+        </p>
+
+        <div class="author-details">
+          <div class="detail-item">
+            <i class="fas fa-book"></i>
+            <span>Publicações: 1 livro</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Formação: Escrita Criativa</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-heart"></i>
+            <span>Paixão: Educação infantil</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-award"></i>
+            <span>Prêmios: 3 conquistas</span>
+          </div>
+        </div>
+
+        <a href="#contato" class="btn">Convidar para evento</a>
+      </div>
+    </section>
+
+    <section id="eventos" class="events-section">
+      <h2>Próximos Eventos</h2>
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-date">15 SET</div>
+          <h3>Feira do Livro de Porto Alegre</h3>
+          <p>Praça da Alfândega, 10h-12h</p>
+          <p>Sessão de autógrafos e contação de histórias com a autora</p>
+          <button>Participar</button>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date">28 OUT</div>
+          <h3>Bienal do Livro SP</h3>
+          <p>Expo Center Norte, 14h-16h</p>
+          <p>
+            Workshop para educadores: "Como usar histórias no desenvolvimento
+            infantil"
+          </p>
+          <button>Participar</button>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date">05 NOV</div>
+          <h3>Contação de Histórias</h3>
+          <p>Biblioteca Municipal BH, 9h30</p>
+          <p>
+            Manhã especial com a história "Como se tornar uma borboleta" e
+            atividades para crianças
+          </p>
+          <button>Participar</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+      <h2>Entre em Contato</h2>
+      <div class="contact-container">
+        <div class="contact-form">
+          <form>
+            <input type="text" placeholder="Seu nome" required />
+            <input type="email" placeholder="Seu e-mail" required />
+            <textarea placeholder="Sua mensagem" required></textarea>
+            <button type="submit">Enviar mensagem</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <p>
+            <i class="fas fa-envelope"></i> alessiazambrunocontato@gmail.com
+          </p>
+          <p><i class="fas fa-phone"></i> (21) 12345-6789</p>
+          <p><i class="fas fa-map-marker-alt"></i> Rio de Janeiro, RJ</p>
+
+          <div class="social-icons">
+            <a href="https://www.instagram.com/alessiazambruno/" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.instagram.com/alessiazambruno/" target="_blank"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="./assets/borboleta.jpg" alt="Logo Borboleta" />
+          <div>Alessia Zambruno</div>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Início</a>
+          <a href="#livros">Livros</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#eventos">Eventos</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+      <p>&copy; 2025 Alessia Zambruno. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
