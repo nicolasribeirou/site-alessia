@@ -45,6 +45,10 @@ header {
   align-items: center;
 }
 
+.butterfly {
+  margin-bottom: 13px;
+}
+
 .logo img {
   height: 60px;
   margin-right: 15px;
